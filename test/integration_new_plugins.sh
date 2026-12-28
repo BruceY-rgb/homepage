@@ -28,7 +28,14 @@ fail() {
 
 # --- al_rtl -----------------------------------------------------------------
 
-default_site="$(build default)"
+fixtures="${tmp_dir}/plugin-fixtures.yml"
+cat >"${fixtures}" <<'YAML'
+include:
+  - _pages
+  - _posts/2022-10-15-rtl.md
+  - _posts/2025-04-28-marimo.md
+YAML
+default_site="$(build default --config "_config.yml,${fixtures}")"
 
 rtl_page="${default_site}/blog/2022/rtl/index.html"
 [ -f "${rtl_page}" ] || fail "RTL demo post was not built"
