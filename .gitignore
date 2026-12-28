@@ -7,6 +7,7 @@ _site
 .ruby-version
 .sass-cache
 .tweet-cache
+assets/img/personal_image-original.png
 .venv
 assets/libs/
 assets/rendercv/rendercv_output/*.typ

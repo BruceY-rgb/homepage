@@ -1,0 +1,59 @@
+education:
+  institution: Zhejiang University
+  degree: B.Eng. in Computer Science and Technology
+  period: Sep 2023 – Jun 2027 (expected)
+  gpa: 4.01/4.3 (88.37/100)
+
+experience:
+  - company: NexIQ
+    full_name: NexIQ, Singapore
+    url: https://nexiqweb-pbjmclws.manus.space/
+    role: AI Platform Architecture Intern
+    period: Apr 2026 – present
+    summary: I work on AI agents that help retail and supply chain teams investigate changes in their data and trace recommendations back to evidence.
+    details:
+      - I co-designed the agent architecture for multi-step investigations. I mapped database tables and SQL queries to business concepts so agents can interpret entities, relationships and metrics consistently.
+      - I proposed a workflow for reviewing, versioning and publishing these definitions. I also evaluated Data Formulator and Tellius to study how analytics tools interpret questions, select charts and explain unusual trends.
+  - company: Lingma
+    full_name: Lingma (Hangzhou) Software Co., Ltd.
+    role: Software Development Intern
+    period: Oct 2025 – Apr 2026
+    summary: I led development of Nexus-Chat and co-built a system that fills out bank forms from customer documents, with a source for each field.
+    projects:
+      - title: Nexus-Chat
+        period: Dec 2025 – Apr 2026
+        detail: I built a messaging application using Socket.IO, Redis and PostgreSQL, and deployed an MCP server. Routing messages across server instances improved the real-time delivery rate by 60%. Several companies at Zhejiang University’s Institute of Computing Innovation adopted the application.
+      - title: Banking automation
+        period: Oct – Dec 2025
+        detail: I built the agent service layer with the Claude Agent SDK and LangChain. A document index and a field index trace each value to a page and a passage. The system flags conflicting or uncertain values for human review. A bank in Singapore deployed it.
+
+honors:
+  - year: 2026
+    award: University Third-Class Scholarship, Academic Excellence Pioneer, Advanced Individual, Outstanding Volunteer
+  - year: 2025
+    award: Outstanding Student Cadre, Outstanding Social Worker, Outstanding Volunteer
+  - year: 2024
+    award: University Third-Class Scholarship, Academic Excellence Pioneer
+
+skills:
+  Programming: C, C++, Python, Java, JavaScript, x86 assembly, RISC-V
+  Frameworks and tools: PyTorch, Next.js, Socket.IO, Zustand, LangChain, Claude Agent SDK, Model Context Protocol (MCP), PostgreSQL, Redis, VS Code, Vivado, Cursor, Trae
+  Certification: National Computer Rank Examination, Level 2 (2024)
+
+activities:
+  - period: Sep 2024 – Jun 2025
+    role: Vice President, Radio Direction Finding Club
+  - period: Sep 2023 – Jun 2025
+    role: Vice Minister, Sports Department, College Student Union
+  - period: Sep 2023 – Jun 2024
+    role: Violinist, Lingyun Symphony Orchestra
+
+interests: Basketball, soccer, running, violin and singing
+
+writing:
+  - title: Inside the Codex harness
+    path: 2026/10/26/AI/codexharness/
+    date: 2026-10-26
+  - title: Agentic AI
+    path: 2026/10/10/AI/AgenticAI/
+    date: 2026-10-10
