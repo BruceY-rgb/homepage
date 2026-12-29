@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    .b { fill: #151414 }
+    .y { fill: #f65e0a }
+    @media (prefers-color-scheme: dark) {
+      .b { fill: #fff7e9 }
+      .y { fill: #ff7924 }
+    }
+  </style>
+  <path class="b" fill-rule="evenodd" d="M1 2h67l13 12v22l-5 6 10 10v12l-5.5 7-11-16H73V36H39v19h-9v18h20l2.5-3.5L65 88v6H1V73h8V22H1Zm29 17v15h25l4-4v-7l-4-4Z"/>
+  <path class="y" d="M42 39h28v13h-5l16 23 16-23h-7V34h37v18h-7L95 88v17h13v21H55v-21h13V88L44 52h-2Z"/>
+</svg>
